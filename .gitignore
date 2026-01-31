@@ -1,8 +1,47 @@
-# Ignore Virtual Environments
+# --- Python Virtual Environments ---
 venv/
 .venv/
 env/
+ENV/
 bin/
 lib/
 include/
 pyvenv.cfg
+
+# --- Python Caches and Metadata ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# --- Environment Variables (Security!) ---
+.env
+.venv
+env.ini
+.env.test
+
+# --- IDEs and Editors ---
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# --- Jupyter Notebooks ---
+.ipynb_checkpoints
