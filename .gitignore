@@ -1,0 +1,8 @@
+# Ignore Virtual Environments
+venv/
+.venv/
+env/
+bin/
+lib/
+include/
+pyvenv.cfg
